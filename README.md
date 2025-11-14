@@ -1,0 +1,9 @@
+1. Apa tantangan paling sulit saat membuat test ini?
+2. Jika Anda diberi waktu tambahan 2 jam, fitur apa yang akan Anda tambahkan?
+3. Apa kelebihan struktur kode Anda dibanding copy paste dari AI?|
+
+Jawaban
+1. Tantangan paling sulit buat saya ada di bagian React dan Node.js CLI, karena ini pertama kalinya saya membangun project React yang terpisah dari backend Laravel. Selama ini saya lebih terbiasa dengan sistem monolith, di mana frontend dan backend jadi satu dalam Laravel. Jadi waktu harus memisahkan keduanya, saya sempat kesulitan memahami alur komunikasi lewat API, pengelolaan token autentikasi, dan konfigurasi antara React dengan Tailwind serta Vite.
+Tapi dari situ saya justru banyak belajar cara kerja arsitektur fullstack yang terpisah, bagaimana frontend berinteraksi secara mandiri dengan REST API, dan bagaimana menulis script CLI yang langsung mengambil data dari backend. Buat saya, bagian ini jadi tantangan sekaligus pengalaman baru yang sangat berharga.
+2. Kalau ada tambahan waktu dua jam, saya ingin menambahkan fitur notifikasi pengingat otomatis (misalnya lewat email atau popup browser) untuk task yang deadline-nya sudah dekat. Jadi user nggak cuma lihat di dashboard atau CLI, tapi juga dapat pengingat langsung. Selain itu, saya juga ingin sedikit memoles tampilan UI supaya lebih interaktif dan mobile-friendly.
+3. Struktur kode yang saya buat benar-benar saya pahami dari alurnya, bukan sekadar hasil tempelan. Setiap bagian saya sesuaikan dengan kebutuhan sistem — mulai dari struktur folder, flow autentikasi, sampai endpoint yang dipakai. Jadi kalau ada error atau perubahan kebutuhan, saya tahu harus ubah di mana. Saya juga menambahkan beberapa penyesuaian kecil seperti validasi, layout yang lebih rapi, dan flow login–dashboard yang realistis, yang menurut saya menunjukkan pemahaman konsep, bukan cuma hasil generate otomatis.
